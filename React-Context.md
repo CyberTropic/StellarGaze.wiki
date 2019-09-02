@@ -1,7 +1,9 @@
 ## How to Avoid Prop Drilling
 ### Use Contexts!
 
-const UserContext = React.createContext()\
+```jsx 
+const UserContext = React.createContext()
+```
 this returns both a provider and a consumer, properties of UserContext\
 to set up provider:
 ```jsx
